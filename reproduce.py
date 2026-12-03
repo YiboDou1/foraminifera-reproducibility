@@ -26,22 +26,43 @@ def cascade_results():
         print(protocol, "whole records (eligible, annotated crop, joint):",
               len(eligible), sum(agrees(r["annotation_crop"], r["reference"]) for r in eligible),
               sum(agrees(r["prediction_crop"], r["reference"]) for r in eligible))
-    totals = dict.fromkeys(("eligible", "annotated_crop", "missed", "wrong_taxon", "crop_net", "joint"), 0)
-    for row in records["source-disjoint"]:
-        if "chambers" not in row["reference"]:
-            continue
-        reference = {"chambers": row["reference"]["chambers"]}
-        before = agrees(row["annotation_crop"], reference)
-        after = agrees(row["prediction_crop"], reference)
-        totals["eligible"] += 1
-        totals["annotated_crop"] += before
-        totals["joint"] += after
-        if row["status"] == "correct_taxon":
-            totals["crop_net"] += before - after
-        else:
-            totals[row["status"]] += before
+    expected = json.loads((DATA / "cascade_reference_totals.json").read_text("utf-8"))
+    for protocol, fields in expected["checks"].items():
+        for field, archived in fields.items():
+            eligible = [row for row in records[protocol] if field in row["reference"]]
+            unmatched_proposals = expected["unmatched"][protocol]
+            matched = [row for row in eligible if row["status"] != "missed"]
+            correct = [row for row in eligible if row["status"] == "correct_taxon"]
+
+            def field_agreement(row, crop):
+                return agrees(row[crop], {field: row["reference"][field]})
+
+            annotated_success = [row for row in eligible if field_agreement(row, "annotation_crop")]
+            joint = sum(field_agreement(row, "prediction_crop") for row in correct)
+            computed = {
+                "eligible_reference": len(eligible),
+                "eligible_proposals": len(matched) + unmatched_proposals,
+                "unmatched_proposals": unmatched_proposals,
+                "jointly_correct": joint,
+                "matched_correct_taxon_n": len(correct),
+                "gt10_correct": len(annotated_success),
+                "gt10_correct_lost_to_unmatched": sum(r["status"] == "missed" for r in annotated_success),
+                "gt10_correct_lost_to_wrong_taxon": sum(r["status"] == "wrong_taxon" for r in annotated_success),
+                "paired_correct_loss": sum(field_agreement(r, "annotation_crop") for r in correct) - joint,
+            }
+            for key, actual in computed.items():
+                assert actual == archived[key], (protocol, field, key, actual, archived[key])
+            print(protocol, field, "counts verified")
+            if protocol == "source-disjoint" and field == "chambers":
+                totals = {
+                    "eligible": len(eligible), "annotated_crop": len(annotated_success),
+                    "missed": computed["gt10_correct_lost_to_unmatched"],
+                    "wrong_taxon": computed["gt10_correct_lost_to_wrong_taxon"],
+                    "crop_net": computed["paired_correct_loss"], "joint": joint,
+                }
     assert totals["annotated_crop"] - totals["missed"] - totals["wrong_taxon"] - totals["crop_net"] == totals["joint"]
     print("Source-disjoint chamber-count attribution:", totals)
+    return totals
 
 
 def ap_results():
@@ -61,3 +82,4 @@ def ap_results():
 if __name__ == "__main__":
     ap_results()
     cascade_results()
+
