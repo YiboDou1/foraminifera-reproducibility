@@ -1,0 +1,5 @@
+d7c3ed59c636e2115d460ae113887ae6080d8980642c9868dd368f88880e76ec  shared-source-yolov9e-s18-best.pt
+60fedb9eb982883a77d8d3db7937f5c50345e8bc09c11b333346edc7488fe161  source-disjoint-yolov9e-s18-best.pt
+561870ff2c79ee780b706655718cfcf0bce3fdec20415e3a11fc98ca726afd55  qwen3-vl-shared-source-v0.1.0.zip
+b4b6b6944c3fa80e13050198683cf3dd749638ff524a34299d4a61031ca92c94  qwen3-vl-source-disjoint-v0.1.0.zip
+74f87293d1d1cf7dc91d77b357f1cf9af2e07cb92c458e028bc237739a5c5afa  corresponding-detector-source.tar.gz

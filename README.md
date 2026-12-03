@@ -36,5 +36,21 @@ Upstream implementations and base weights remain subject to their own terms:
 - [YOLOv9](https://github.com/WongKinYiu/yolov9) and [Ultralytics](https://github.com/ultralytics/ultralytics)
 - [Qwen3-VL-4B-Instruct](https://huggingface.co/Qwen/Qwen3-VL-4B-Instruct)
 
-The CPU scoring route uses frozen outputs and requires no model downloads or retraining. See training/README.md for the original training and export entry points and training/detector_checkpoints.json for the checkpoint hashes. Model binaries are distributed separately as Release assets when available. Use the matching upstream source and license described in training/README.md.
+The CPU scoring route uses frozen outputs and requires no model downloads or retraining. See training/README.md for the training and export entry points. The [v0.1.0 release](https://github.com/YiboDou1/foraminifera-reproducibility/releases/tag/v0.1.0) contains the following five assets.
+
+| Asset | Use |
+| --- | --- |
+| shared-source-yolov9e-s18-best.pt | Detector used for the original shared-source cascade |
+| source-disjoint-yolov9e-s18-best.pt | Detector used for the original source-disjoint cascade |
+| qwen3-vl-shared-source-v0.1.0.zip | Shared-source LoRA adapter for Qwen3-VL-4B-Instruct |
+| qwen3-vl-source-disjoint-v0.1.0.zip | Source-disjoint LoRA adapter for Qwen3-VL-4B-Instruct |
+| corresponding-detector-source.tar.gz | Corresponding detector source and license texts |
+
+The public detector files keep all serialized model tensors unchanged and replace
+internal path strings in the checkpoint metadata with local placeholders.
+Use RELEASE-SHA256SUMS to verify the distributed files. The remaining detector
+runs are covered by the frozen predictions, manifests and training settings.
+The hashes in training/detector_checkpoints.json identify the original
+research checkpoints and may differ from the public copies with path metadata
+removed. See training/README.md for upstream licenses.
 
