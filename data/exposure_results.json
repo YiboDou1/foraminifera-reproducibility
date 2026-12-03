@@ -1,0 +1,40 @@
+{
+  "folds": [
+    {
+      "fold": "A",
+      "scope": "primary",
+      "target_minus_donor_pp": {
+        "fold_common": 5.614649454327997,
+        "study_common18": 5.929817049000019,
+        "all_test_taxa": 5.614649454327997
+      }
+    },
+    {
+      "fold": "B",
+      "scope": "primary",
+      "target_minus_donor_pp": {
+        "fold_common": 2.5983167314535702,
+        "study_common18": 1.485197363138968,
+        "all_test_taxa": 2.5983167314535702
+      }
+    },
+    {
+      "fold": "C",
+      "scope": "primary",
+      "target_minus_donor_pp": {
+        "fold_common": 1.0625416352949446,
+        "study_common18": 1.1831548982616513,
+        "all_test_taxa": 1.0625416352949446
+      }
+    },
+    {
+      "fold": "D",
+      "scope": "stress_test",
+      "target_minus_donor_pp": {
+        "fold_common": 5.936175376823128,
+        "study_common18": 5.7046909368245196,
+        "all_test_taxa": 5.6987283617502
+      }
+    }
+  ]
+}

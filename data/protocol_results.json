@@ -1,0 +1,172 @@
+{
+  "individual_results": [
+    {
+      "model": "yolov9e",
+      "condition": "fair",
+      "seed": 18,
+      "panel": "full",
+      "AP_percent": 66.16345130370642
+    },
+    {
+      "model": "yolov9e",
+      "condition": "fair",
+      "seed": 18,
+      "panel": "paired",
+      "AP_percent": 60.632560577187974
+    },
+    {
+      "model": "yolov9e",
+      "condition": "fair",
+      "seed": 19,
+      "panel": "full",
+      "AP_percent": 65.79114026515019
+    },
+    {
+      "model": "yolov9e",
+      "condition": "fair",
+      "seed": 19,
+      "panel": "paired",
+      "AP_percent": 60.298518587128555
+    },
+    {
+      "model": "yolov9e",
+      "condition": "fair",
+      "seed": 20,
+      "panel": "full",
+      "AP_percent": 66.3956344845952
+    },
+    {
+      "model": "yolov9e",
+      "condition": "fair",
+      "seed": 20,
+      "panel": "paired",
+      "AP_percent": 59.49807228452805
+    },
+    {
+      "model": "yolov9e",
+      "condition": "source",
+      "seed": 18,
+      "panel": "full",
+      "AP_percent": 51.22340580628316
+    },
+    {
+      "model": "yolov9e",
+      "condition": "source",
+      "seed": 18,
+      "panel": "paired",
+      "AP_percent": 50.927167090134986
+    },
+    {
+      "model": "yolov9e",
+      "condition": "source",
+      "seed": 19,
+      "panel": "full",
+      "AP_percent": 51.378105357415414
+    },
+    {
+      "model": "yolov9e",
+      "condition": "source",
+      "seed": 19,
+      "panel": "paired",
+      "AP_percent": 49.00085044078059
+    },
+    {
+      "model": "yolov9e",
+      "condition": "source",
+      "seed": 20,
+      "panel": "full",
+      "AP_percent": 52.0745141377224
+    },
+    {
+      "model": "yolov9e",
+      "condition": "source",
+      "seed": 20,
+      "panel": "paired",
+      "AP_percent": 51.78249949413383
+    },
+    {
+      "model": "v7x",
+      "condition": "fair",
+      "seed": 18,
+      "panel": "full",
+      "AP_percent": 67.58597779190913
+    },
+    {
+      "model": "v7x",
+      "condition": "fair",
+      "seed": 18,
+      "panel": "paired",
+      "AP_percent": 59.17823594638637
+    },
+    {
+      "model": "v7x",
+      "condition": "fair",
+      "seed": 19,
+      "panel": "full",
+      "AP_percent": 64.54506561212983
+    },
+    {
+      "model": "v7x",
+      "condition": "fair",
+      "seed": 19,
+      "panel": "paired",
+      "AP_percent": 54.31698203578089
+    },
+    {
+      "model": "v7x",
+      "condition": "fair",
+      "seed": 20,
+      "panel": "full",
+      "AP_percent": 64.09617355684686
+    },
+    {
+      "model": "v7x",
+      "condition": "fair",
+      "seed": 20,
+      "panel": "paired",
+      "AP_percent": 57.80286323298044
+    },
+    {
+      "model": "v7x",
+      "condition": "source",
+      "seed": 18,
+      "panel": "full",
+      "AP_percent": 53.00286794895399
+    },
+    {
+      "model": "v7x",
+      "condition": "source",
+      "seed": 18,
+      "panel": "paired",
+      "AP_percent": 55.542026733056304
+    },
+    {
+      "model": "v7x",
+      "condition": "source",
+      "seed": 19,
+      "panel": "full",
+      "AP_percent": 44.58806675111192
+    },
+    {
+      "model": "v7x",
+      "condition": "source",
+      "seed": 19,
+      "panel": "paired",
+      "AP_percent": 44.49487841467157
+    },
+    {
+      "model": "v7x",
+      "condition": "source",
+      "seed": 20,
+      "panel": "full",
+      "AP_percent": 44.87971023526661
+    },
+    {
+      "model": "v7x",
+      "condition": "source",
+      "seed": 20,
+      "panel": "paired",
+      "AP_percent": 43.56262063336301
+    }
+  ]
+}
