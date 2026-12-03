@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use the evaluation code or frozen experiment outputs, please cite this release."
+type: software
+title: "Source-aware evaluation of benthic foraminifera: Reproducibility package"
+authors:
+  - given-names: Yibo
+    family-names: Dou
+version: "0.1.0"
+date-released: "2026-12-03"
+repository-code: "https://github.com/YiboDou1/foraminifera-reproducibility"
+url: "https://github.com/YiboDou1/foraminifera-reproducibility/releases/tag/v0.1.0"

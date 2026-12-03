@@ -2,6 +2,14 @@
 
 Code and frozen evaluation inputs for the manuscript *Shared-source evaluation overestimates cross-source identification performance in benthic foraminifera*.
 
+## Citation
+
+If you use the evaluation code or frozen experiment outputs, please cite the version you used.
+
+> Dou, Y. (2026). *Source-aware evaluation of benthic foraminifera: Reproducibility package* (Version 0.1.0) [Computer software]. [GitHub release](https://github.com/YiboDou1/foraminifera-reproducibility/releases/tag/v0.1.0).
+
+The software citation is also available in [CITATION.cff](CITATION.cff). If you use the original images or annotations, also cite the [Forams-detect dataset](https://doi.org/10.5281/zenodo.17608881).
+
 ## Reproduce the core results on a CPU
 
 Use Python 3.10 or newer in a fresh virtual environment.
