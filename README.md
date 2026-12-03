@@ -36,4 +36,5 @@ Upstream implementations and base weights remain subject to their own terms:
 - [YOLOv9](https://github.com/WongKinYiu/yolov9) and [Ultralytics](https://github.com/ultralytics/ultralytics)
 - [Qwen3-VL-4B-Instruct](https://huggingface.co/Qwen/Qwen3-VL-4B-Instruct)
 
-The CPU scoring route uses frozen outputs and requires no model downloads or retraining. The detector checkpoint size inventory in training/ records retained files and does not serve as a public weight download. Model binaries and licensing documentation are handled separately from these scoring scripts.
+The CPU scoring route uses frozen outputs and requires no model downloads or retraining. See training/README.md for the original training and export entry points and training/detector_checkpoints.json for the checkpoint hashes. Model binaries are distributed separately as Release assets when available. Use the matching upstream source and license described in training/README.md.
+

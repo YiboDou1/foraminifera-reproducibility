@@ -1,0 +1,122 @@
+[
+  {
+    "asset": "fair-v7x-s18.pt",
+    "sha256": "4166f4a5c4d42fc568241aaa901beeebb9fc64c48a7dc4e1930084f3884dc768",
+    "bytes": 142409529,
+    "license": "GPL-3.0"
+  },
+  {
+    "asset": "source-v7x-s18.pt",
+    "sha256": "52527ed4fbb2b2db9712edeed5005ebd69d694c983fcd650447c67ee78675cd4",
+    "bytes": 142409465,
+    "license": "GPL-3.0"
+  },
+  {
+    "asset": "fair-v7x-s19.pt",
+    "sha256": "7c6db580dcd4c400fee973ba95763f14d313caa2cc223c7f54091560c1d050b0",
+    "bytes": 142409529,
+    "license": "GPL-3.0"
+  },
+  {
+    "asset": "source-v7x-s19.pt",
+    "sha256": "ab5ab6ef82ef04ef2bda4b450dfd02b62ac274bea0dd29ae5664595529bc9d56",
+    "bytes": 142409529,
+    "license": "GPL-3.0"
+  },
+  {
+    "asset": "fair-v7x-s20.pt",
+    "sha256": "7e448323fefe81dbd05f9d4d3144d0983e99405b25249d3b4689fa1d56f44e86",
+    "bytes": 142409529,
+    "license": "GPL-3.0"
+  },
+  {
+    "asset": "source-v7x-s20.pt",
+    "sha256": "d3593a136208750863d312bc9d462c371faf37bfae39a441ec47eba7a21278a3",
+    "bytes": 142409529,
+    "license": "GPL-3.0"
+  },
+  {
+    "asset": "fair-yolov9e-s18.pt",
+    "sha256": "dafa055773b6f9f71a3456d5dd704098687edc3aae4db6eb4a7e120ca0f14947",
+    "bytes": 117365090,
+    "license": "AGPL-3.0"
+  },
+  {
+    "asset": "source-yolov9e-s18.pt",
+    "sha256": "537ad13654e5d066384cc513563ef3152f1193efb2a1aa79a394790fee1d60e6",
+    "bytes": 117362018,
+    "license": "AGPL-3.0"
+  },
+  {
+    "asset": "fair-yolov9e-s19.pt",
+    "sha256": "e0923669899f16ffe24e2699c8513d8aeb4f717add82f81c565f82a32ca55572",
+    "bytes": 117365026,
+    "license": "AGPL-3.0"
+  },
+  {
+    "asset": "source-yolov9e-s19.pt",
+    "sha256": "73824e0922953abb7f54d4f51fd055196da5f48bbf4be4915a83848103d2af12",
+    "bytes": 117362018,
+    "license": "AGPL-3.0"
+  },
+  {
+    "asset": "fair-yolov9e-s20.pt",
+    "sha256": "06f6350e9cfcfff52f9fac80ea7062e5ea76fe51558f8a434586a00fafaf35e0",
+    "bytes": 117362018,
+    "license": "AGPL-3.0"
+  },
+  {
+    "asset": "source-yolov9e-s20.pt",
+    "sha256": "48a3ce0b7dbbc9a95bb6a5bc8c8a65f7cfb766d38fc182bd6106b74a224d3e47",
+    "bytes": 117362018,
+    "license": "AGPL-3.0"
+  },
+  {
+    "asset": "A-target.pt",
+    "sha256": "308ffb525b103c19786b7dc47813db5898bf043e2a2687f2a3b8f58f33ac86e5",
+    "bytes": 117362082,
+    "license": "AGPL-3.0"
+  },
+  {
+    "asset": "A-donor.pt",
+    "sha256": "9fcfa3ff63e8bc38d8be98ab1e7c613d59c56e940a61a783dc0794838f5cfb8b",
+    "bytes": 117362082,
+    "license": "AGPL-3.0"
+  },
+  {
+    "asset": "B-target.pt",
+    "sha256": "08901aaa9584830ff6159a6b1699474574f375372dccc1ead8e17dce3e49dca6",
+    "bytes": 117362082,
+    "license": "AGPL-3.0"
+  },
+  {
+    "asset": "B-donor.pt",
+    "sha256": "1fbfaaccc59bc8832c5eb1aebc04355c20d162e7719e9e748c6ea689af5dbced",
+    "bytes": 117362082,
+    "license": "AGPL-3.0"
+  },
+  {
+    "asset": "C-target.pt",
+    "sha256": "410efc73cec2610c7b954586149d2ac4a0df793309f58c8feb2d5464dc83d007",
+    "bytes": 117362082,
+    "license": "AGPL-3.0"
+  },
+  {
+    "asset": "C-donor.pt",
+    "sha256": "b3ae7e9aa6ebde26fb489da411efd983d4fb85c4d330fbbbf2a55bbb625f66d8",
+    "bytes": 117362082,
+    "license": "AGPL-3.0"
+  },
+  {
+    "asset": "D-target.pt",
+    "sha256": "6f3a97f7895be0cfe90fbff9dfa8215841c9c64bf7dee8080084e564f44d979b",
+    "bytes": 117362082,
+    "license": "AGPL-3.0"
+  },
+  {
+    "asset": "D-donor.pt",
+    "sha256": "cc312d98cbafd47c781204814a9f934463151c1efd2158d852b9dd8bc677e421",
+    "bytes": 117362082,
+    "license": "AGPL-3.0"
+  }
+]
